@@ -1,0 +1,24 @@
+# Virtual environments
+venv/
+.venv/
+
+# Model files
+models/
+*.keras
+*.h5
+*.pkl
+
+# IDE files
+.idea/
+.vscode/
+
+# __pycache__
+__pycache__/
+*.pyc
+
+.idea/brain-tumor-classification.iml
+.idea/inspectionProfiles/profiles_settings.xml
+.idea/misc.xml
+.idea/modules.xml
+.idea/vcs.xml
+.idea/workspace.xml
